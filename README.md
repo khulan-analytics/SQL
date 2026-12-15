@@ -4,7 +4,7 @@ This project looks at how 50,000 Freddie Mac mortgages originated in 2025 have p
 
 I did the loading, cleaning, validation and analysis in SQL with DuckDB, then built a Streamlit dashboard so the results are easy to explore.
 
-Live dashboard: [add your Streamlit link here]
+Live dashboard: [https://gitsqpl.streamlit.app/]
 
 ## What I found
 
